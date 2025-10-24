@@ -1,0 +1,41 @@
+body{
+    background: url(../assets/hollow\ 1.avif) cover/fixed;
+}   
+
+.container {
+    background-color: #1a1a1a; /* Color oscuro tipo Hollow Knight */
+    color: white; /* Para que el texto sea legible */
+    padding: 30px;
+    border-radius: 20px;
+    
+}
+
+.carousel-container {
+  background-color: #1c1c1c; /* Fondo oscuro (puedes cambiar el color) */
+  padding: 40px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#carouselId {
+  width: 60%; /* Ajusta el ancho del carrusel */
+  max-width: 800px; /* Tamaño máximo */
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+}
+
+.carousel-inner img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+/* Asegura que el fondo cubra toda la página */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
